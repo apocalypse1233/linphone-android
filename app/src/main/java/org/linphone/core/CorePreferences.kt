@@ -284,7 +284,7 @@ class CorePreferences
         get() = config.getString("app", "default_domain", "sip.linphone.org")!!
 
     val pushNotificationCompatibleDomains: Array<String>
-        get() = config.getStringList("app", "push_notification_domains", arrayOf("sip.linphone.org"))
+        get() = config.getStringList("app", "push_notification_domains", arrayOf("sip.linphone.org", "10.90.1.1", "217.160.158.27", "10.15.20.88", "darkvps.freeddns.org", "darkvps.linkpc.net", "darkserver.freeddns.org", "darkserver.linkpc.net"))
 
     @get:WorkerThread
     val darkModeAllowed: Boolean
